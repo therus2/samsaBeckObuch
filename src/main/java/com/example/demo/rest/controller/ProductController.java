@@ -14,7 +14,7 @@ import org.springframework.web.bind.annotation.RestController;
 public class ProductController {
     private final ProductService productService;
 
-    @GetMapping("/{id}")
+    @GetMapping("product/{id}")
     public Product getById(@PathVariable(name = "id") long id) {
         return productService.getById(id);
     }
